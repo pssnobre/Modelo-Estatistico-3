@@ -1,0 +1,19 @@
+## Claude Code local settings
+.claude/
+
+## .NET
+bin/
+obj/
+*.user
+
+## Rider / VS
+.vs/
+.idea/
+*.suo
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+
+## Generated game exports (session output, not source)
+Jogos_*.xlsx
